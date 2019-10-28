@@ -17,3 +17,10 @@ Submit assignments with link to PR without merging to master.
 * Do lab D first because it takes the longest.
 * Go to seatlle-301d53/configs to get the configuration files (eslint.json, .gitignore, README_TEMPLATE.md)
 * This lab sets you up for the rest of the course.
+
+# SMACSS
+1. Base - most of the tag styling
+2. Layout - layout and sizing styling
+3. Module - small components of site
+4. State - :hover and other states
+5. Theme - not necessary in most sites
