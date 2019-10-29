@@ -29,6 +29,9 @@
 * .removeClass(): removed the specified class
 ### CSS
 * .css(): allows you to access and modify css
-
+  * .css('<css property>','value'[,]);
+### Working with elements
+* .each(callback): allows you to perform a callback on each element in a set
+### Handling events
+* .on('<event>', function(){}): .on() is used to handle all events
 #### Ducket pg. 302 - 305 is a great cheat sheet
-
