@@ -1,0 +1,34 @@
+## Read 02: jQuery, Events, and The DOM
+
+### jQuery General Info
+* jQuery makes it simpler to select elements ($('div')...)
+* jQuery has lots of built in methods for performing actions on the selected item(s) 
+  * $('div').addClass('example')
+* jQuery is cross compatible with most major browsers, so you can handle events without accounting for browser variances.
+### Getting started
+* jQuery should only be run after the document is loaded
+  * $(document).ready(function() { // insert jQuery here }
+  * Abbreviated: $(function() { // insert jQuery here });
+* Variables containing a jQuery object are often preceded with the '$' character 
+  * let $listItems = $('li');
+* jQuery medthods applied to a selector containing multiple elements will perform an implicit loop on all the elements
+* jQuery methods can be chained together to perform multiple operations in sequence
+  * $( 'l i [i d!="one"] ') . hide() . delay(SOO) . fadeln(1400);
+### Getting Content
+* .html(): returns HTML content of element(s); can also be used to assign HTML content
+* .text(): return text content of element(s); can also be used to change text content
+### Adding elements
+* .before(): adds an element passed as an argument before calling element
+* .after(): adds an element passed as an argument after the calling element
+* .prepend(): adds an element passed as an argument as the calling element's first child
+* .append(): adds an element passed as an argument as the calling element's last child
+### Attributes
+* .attr(): get or set attributes
+* .removeAttr(): remove a specified attribute
+* .addClass(): add the specified class
+* .removeClass(): removed the specified class
+### CSS
+* .css(): allows you to access and modify css
+
+#### Ducket pg. 302 - 305 is a great cheat sheet
+
