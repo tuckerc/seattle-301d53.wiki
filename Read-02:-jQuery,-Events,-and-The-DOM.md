@@ -34,4 +34,7 @@
 * .each(callback): allows you to perform a callback on each element in a set
 ### Handling events
 * .on('<event>', function(){}): .on() is used to handle all events
+### Referencing jQuery in a site
+* use the Google CDN: <script src=" //ajax .googl eapi s . com/ ajax/l i bs/ jquery / 1.10 . 2/ jquery .min. js "></ script>
+* place the script tag at the very end of the body
 #### Ducket pg. 302 - 305 is a great cheat sheet
