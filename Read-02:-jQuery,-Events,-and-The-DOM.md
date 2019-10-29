@@ -22,6 +22,7 @@
 * .after(): adds an element passed as an argument after the calling element
 * .prepend(): adds an element passed as an argument as the calling element's first child
 * .append(): adds an element passed as an argument as the calling element's last child
+#### Ducket pg. 302 - 305 is a great cheat sheet
 ### Attributes
 * .attr(): get or set attributes
 * .removeAttr(): remove a specified attribute
@@ -37,4 +38,3 @@
 ### Referencing jQuery in a site
 * use the Google CDN: <script src=" //ajax .googl eapi s . com/ ajax/l i bs/ jquery / 1.10 . 2/ jquery .min. js "></ script>
 * place the script tag at the very end of the body
-#### Ducket pg. 302 - 305 is a great cheat sheet
