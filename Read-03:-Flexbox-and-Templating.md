@@ -70,4 +70,12 @@
   * align-items: `align-items: stretch | flex-start | flex-end | center | baseline | first baseline | last baseline | start | end | self-start | self-end + ... safe | unsafe;`
   * align-content: `align-content: flex-start | flex-end | center | space-between | space-around | space-evenly | stretch | start | end | baseline | first baseline | last baseline + ... safe | unsafe;`
 * Properties for the children (flex items)
-  * order: assign an integer to 
+  * order: `order: <number>;` assign an integer to each item in the flexbox for their order of appearance
+  * flex-grow: `flex-grow: <number>;` assign proportional ratio to other items in flexbox
+  * flex-shrink: `flex-shrink: <number>;` gives an item the ability to shrink if necessary 
+  * flex-basis: `flex-basis: <length> | auto; /* default auto */` defines the default size of an element before the remaining space is distributed
+  * flex: `flex: none | [ <'flex-grow'> <'flex-shrink'>? || <'flex-basis'> ]` This is the preferred method, because it sets the parameters intelligently
+  * align-self: `align-self: auto | flex-start | flex-end | center | baseline | stretch;`allows the default alignment (or the one specified by align-items) to be overridden for individual flex items
+## Flexbox Froggy
+  * good exercise in implementing flexbox
+  * also check out [Grid Garden](https://codepip.com/games/grid-garden/)
