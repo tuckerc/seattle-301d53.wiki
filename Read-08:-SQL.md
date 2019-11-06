@@ -9,7 +9,7 @@
 ### Where clause
 `SELECT column, ...
  From table
- WHERE (condition AND condition) or condition;
+ WHERE (condition AND condition) or condition;`
 
 ### Conditional operators
 * = Case sensitive exact string comparison (notice the single equals)
